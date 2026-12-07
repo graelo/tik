@@ -8,6 +8,17 @@ and this project adheres to
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-07
+
+### Changed
+
+- Update dependencies: `clap` to 4.6.10, `clap_complete` to 4.6.12,
+  `clap_derive` to 4.6.9, `proc-macro2` to 1.0.107, `quote` to 1.0.47,
+  and `syn` to 3.0.10
+- Update GitHub Actions dependencies across the CI workflows, including
+  `taiki-e/install-action` to v2.90.3 and `renovatebot/github-action`
+  to v46.3.10
+
 ## [0.2.1] - 2026-10-13
 
 ### Added
@@ -132,6 +143,7 @@ and this project adheres to
   fish, PowerShell)
 - Read from files or stdin
 
-[Unreleased]: https://github.com/graelo/tik/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/graelo/tik/compare/v0.2.2...HEAD
+[0.2.2]: https://github.com/graelo/tik/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/graelo/tik/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/graelo/tik/compare/v0.1.3...v0.2.0
